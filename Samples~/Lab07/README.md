@@ -63,6 +63,8 @@ Interpretację i ocenę końcową zatwierdza prowadzący.
 
 ## Jeden wniosek
 
+Szybsze wykonanie po modyfikacji może wynikać z treningu. Wskaż tę możliwość, jeśli każdy zaczynał od tego samego wariantu.
+
 Zmiana ___ wpłynęła na ___; w warunku ___ może nie pomóc, ponieważ ___.
 
 ## Oddanie całego bloku

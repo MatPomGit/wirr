@@ -72,6 +72,8 @@ Nie przypisuj pomiaru głębi urządzeniu, jeśli provider go nie udostępnia. B
 
 ## Jeden wniosek
 
+Rozdziel fałszywe wskazanie od braku wskazania obiektu, który powinien być widoczny. Poprawa jednej liczby nie musi poprawiać drugiej.
+
 Anomalia wynikała z ___; poprawka ___ działała dla ___, ale ___.
 
 ## Oddanie całego bloku
