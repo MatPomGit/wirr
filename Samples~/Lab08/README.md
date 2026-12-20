@@ -44,7 +44,7 @@ Dodaj drugi moduł: potwierdzenie zakończenia inspekcji. Uruchom przygotowany t
 | 3.0 | Uruchom gotowy mini-demonstrator, użytkownik osiąga cel |
 | 3.5 | Zmień jeden moduł i porównaj wynik |
 | 4.0 | Wyjaśnij, dla jakiego użytkownika i problemu zmiana ma sens |
-| 4.5 | Dobierz drugi moduł i przetestuj demonstrator u innej osoby lub w trybie gościa |
+| 4.5 | Dobierz drugi moduł i sprawdź go w przygotowanym GUEST_SIM. Próbę GUEST_HUMAN, jeśli ją wykonasz, zapisz oddzielnie. |
 | 5.0 | Ukaż zastosowanie w 60–90 s i jego ograniczenie na podstawie krótkiej kontrpróby |
 
 Interpretację i ocenę końcową zatwierdza prowadzący.
@@ -62,6 +62,8 @@ Interpretację i ocenę końcową zatwierdza prowadzący.
 **Nieważna próba:** Test prowadzony krok po kroku przez autora nie potwierdza samodzielnego wykonania. Błąd scenariusza gościa nie jest obserwacją błędu człowieka.
 
 ## Jeden wniosek
+
+Próba GUEST_SIM sprawdza scenariusz, nie zachowanie człowieka. Ogranicz wniosek do trybu, który rzeczywiście zastosowano.
 
 Demonstrator pomaga ___ w ___; kontrpróba pokazała ograniczenie ___.
 

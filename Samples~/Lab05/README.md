@@ -67,6 +67,8 @@ Interpretację i ocenę końcową zatwierdza prowadzący.
 
 ## Jeden wniosek
 
+Model z krótszym czasem klatki odrzuć jako zamiennik, jeśli nie zachował cechy potrzebnej do wykonania zadania.
+
 Wariant ___ zachowuje ___ przy koszcie ___; jego granicą jest ___.
 
 ## Oddanie całego bloku

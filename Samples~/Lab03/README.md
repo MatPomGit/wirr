@@ -72,6 +72,8 @@ Oznacz próbę jako nieważną przy braku referencji lub śledzenia. Nie mieszaj
 
 ## Jeden wniosek
 
+Stałe przesunięcie i duży rozrzut to dwa różne problemy. Jeśli śledzenie nie wróciło, zapisz brak odzyskania zamiast czasu 0 s.
+
 Warunek ___ zmienił ___; po utracie śledzenia ___, a wynik nie dowodzi ___.
 
 ## Oddanie całego bloku

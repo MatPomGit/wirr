@@ -63,6 +63,8 @@ Interpretację i ocenę końcową zatwierdza prowadzący.
 
 ## Jeden wniosek
 
+Wynik serii 10/100 nie identyfikuje sam z siebie ograniczenia CPU lub GPU. Wskaż to, co zmieniło się w Twoim pomiarze.
+
 Przy zmianie ___ czas klatki zmienił się ___; porównanie ogranicza ___.
 
 ## Oddanie całego bloku

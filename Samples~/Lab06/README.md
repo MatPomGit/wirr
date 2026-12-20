@@ -67,6 +67,8 @@ Interpretację i ocenę końcową zatwierdza prowadzący.
 
 ## Jeden wniosek
 
+Płynny obraz nie potwierdza świeżości danych. Jeśli nie znasz relacji zegarów, nie interpretuj różnicy ich wskazań jako opóźnienia transportu.
+
 Mimo płynnego obrazu dane były ___; strategia ___ pomaga, lecz ___.
 
 ## Oddanie całego bloku

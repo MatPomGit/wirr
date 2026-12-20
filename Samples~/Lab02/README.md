@@ -63,6 +63,8 @@ Interpretację i ocenę końcową zatwierdza prowadzący.
 
 ## Jeden wniosek
 
+Krótszy czas przy większej liczbie pomyłek nie rozstrzyga, która technika jest lepsza. Podaj, który wynik był ważniejszy w tym zadaniu.
+
 Technika ___ pomaga przy ___; koszt lub ograniczenie tej decyzji to ___.
 
 ## Oddanie całego bloku
